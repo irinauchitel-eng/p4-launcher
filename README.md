@@ -1,0 +1,27 @@
+# P4 Launcher – Irina Uchitel
+
+גרסה של P4 Launcher ללוח **Guition ESP32-P4 4.3" (JC4880P443C, שבב v3)**, מבוססת על 0.33.0 של
+[abedchina/esp32-p4-launcher-v3-fix](https://github.com/abedchina/esp32-p4-launcher-v3-fix) (שמבוסס על giltal/ESP32_P4_Launcher).
+
+## מה שונה מהמקור
+- השם במסך הבית: **Irina Uchitel** (במקום Abed Mihilia).
+- עדכוני הלאנצ'ר (Settings → Update) מגיעים מה-repo הזה:
+  `https://github.com/irinauchitel-eng/p4-launcher/releases/latest/download/latest.json`
+- רשימת האפליקציות של ה-Store נלקחת מה-release `apps` של ה-repo הזה (האפליקציות עצמן עדיין מאוחסנות אצל abedchina).
+- מספר גרסה: 0.33.1 (קוד זהה ל-0.33.0, רק השינויים שלמעלה).
+- רקע פרחים: `SDcard/launcher/background.png` (480×800).
+
+## התקנה
+**דרך א' – בלי צריבה (הלוח כבר מריץ Launcher 0.33):**
+1. מעתיקים את תוכן התיקייה `SDcard` לשורש כרטיס ה-SD (הקבצים `launcher/background.png`, `update/ota_url.txt`, `update/apps_url.txt`).
+2. מחזירים את הכרטיס ללוח, מתחברים ל-Wi-Fi ובוחרים Settings → Update. הלאנצ'ר יוריד את 0.33.1 מה-repo הזה.
+
+**דרך ב' – צריבה מלאה:**
+צורבים את `firmware/launcher_guition_p4_43_v3_0.33.1_full.bin` בכתובת `0x0` עם esptool-js (Chrome/Edge) או:
+```
+esptool --chip esp32p4 write-flash 0x0 launcher_guition_p4_43_v3_0.33.1_full.bin
+```
+
+## Releases
+- `v0.33.1` – `launcher_guition_p4_43_v3.bin` + `latest.json`
+- `apps` (pre-release) – `apps.json`
