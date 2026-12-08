@@ -1,10 +1,10 @@
-# Flash the P4 Launcher 0.33.3 (Irina) to the ESP32-P4 on COM4
+# Flash the P4 Launcher 0.33.4 (Irina) to the ESP32-P4 on COM4
 # Uses a recent esptool (v5+), installed into a local "_esptool" folder,
 # because the esptool bundled with Thonny (4.8) does not handle the ESP32-P4 v3.
 import os, sys, subprocess
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-fw = os.path.join(HERE, "firmware", "launcher_guition_p4_43_v3_0.33.3_full.bin")
+fw = os.path.join(HERE, "firmware", "launcher_guition_p4_43_v3_0.33.4_full.bin")
 PORT = "COM4"
 LIB = os.path.join(HERE, "_esptool")
 
