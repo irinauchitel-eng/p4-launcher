@@ -6,8 +6,8 @@
 ## מה שונה מהמקור
 - השם במסך הבית: **Irina Uchitel** (במקום Abed Mihilia).
 - עדכוני הלאנצ'ר (Settings → Update) מגיעים מה-repo הזה:
-  `https://github.com/irinauchitel-eng/p4-launcher/releases/latest/download/latest.json`
-- רשימת האפליקציות של ה-Store נלקחת מה-release `apps` של ה-repo הזה (האפליקציות עצמן עדיין מאוחסנות אצל abedchina).
+  `https://raw.githubusercontent.com/irinauchitel-eng/p4-launcher/main/latest.json`
+- רשימת האפליקציות של ה-Store נלקחת מהקובץ `apps.json` שב-repo הזה (האפליקציות עצמן עדיין מאוחסנות אצל abedchina).
 - מספר גרסה: 0.33.1 (קוד זהה ל-0.33.0, רק השינויים שלמעלה).
 - רקע פרחים: `SDcard/launcher/background.png` (480×800).
 
@@ -22,6 +22,9 @@
 esptool --chip esp32p4 write-flash 0x0 launcher_guition_p4_43_v3_0.33.1_full.bin
 ```
 
-## Releases
-- `v0.33.1` – `launcher_guition_p4_43_v3.bin` + `latest.json`
-- `apps` (pre-release) – `apps.json`
+## קבצי השרת (ב-repo הזה)
+- `latest.json` – מידע על הגרסה האחרונה (הלאנצ'ר בודק אותו ב-Settings → Update)
+- `release/launcher_guition_p4_43_v3.bin` – קובץ העדכון
+- `apps.json` – רשימת האפליקציות של ה-Store
+
+לפרסום גרסה חדשה: מחליפים את `release/launcher_guition_p4_43_v3.bin`, ומעדכנים ב-`latest.json` את `version`, `size` ו-`sha256`.

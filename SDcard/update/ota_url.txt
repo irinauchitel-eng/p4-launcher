@@ -1,1 +1,1 @@
-https://github.com/irinauchitel-eng/p4-launcher/releases/latest/download/latest.json
+https://raw.githubusercontent.com/irinauchitel-eng/p4-launcher/main/latest.json

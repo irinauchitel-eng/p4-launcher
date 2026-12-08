@@ -1490,11 +1490,11 @@ done
    upd_bad /sd/update/launcher.done    I (%lu) %s: installed to %s
     E (%lu) %s: install failed: %s
  W (%lu) %s: online update: %s
-  https://github.com/irinauchitel-eng/p4-launcher/releases/latest/download/latest.json        /sd/update/ota_url.txt  boards  guition_p4_43   url c6  No release has been published yet.  No release for this board yet.  Could not reach the update server (%s). The release information is not valid.   /sd/update  /sd/update/launcher.tmp %02x    The download did not finish.    The download is damaged (SHA-256 mismatch). Out of memory.  P4-Launcher lx_http W (%lu) %s: connect failed: %s
+  https://raw.githubusercontent.com/irinauchitel-eng/p4-launcher/main/latest.json             /sd/update/ota_url.txt  boards  guition_p4_43   url c6  No release has been published yet.  No release for this board yet.  Could not reach the update server (%s). The release information is not valid.   /sd/update  /sd/update/launcher.tmp %02x    The download did not finish.    The download is damaged (SHA-256 mismatch). Out of memory.  P4-Launcher lx_http W (%lu) %s: connect failed: %s
  W (%lu) %s: no HTTP response
    no HTTP response    too many redirects  %d.%d.%d    lx_appstore W (%lu) %s: %s
  %s.tmp  HTTP %d connection lost SD card write failed    incomplete  damaged (SHA-256)   I (%lu) %s: installing %s %s to %s
- %s did not download (%s).   dir icon    description category    author  /sd/launcher/store/%s.png   updated did not download    https://github.com/irinauchitel-eng/p4-launcher/releases/download/apps/apps.json        /sd/update/apps_url.txt No apps have been published yet.    Could not reach the app server (%s).    The app list is not valid.  community   folders I (%lu) %s: catalogue: %d apps, %d community
+ %s did not download (%s).   dir icon    description category    author  /sd/launcher/store/%s.png   updated did not download    https://raw.githubusercontent.com/irinauchitel-eng/p4-launcher/main/apps.json           /sd/update/apps_url.txt No apps have been published yet.    Could not reach the app server (%s).    The app list is not valid.  community   folders I (%lu) %s: catalogue: %d apps, %d community
    gamepads    I (%lu) %s: gamepad database %s
     I (%lu) %s: %d of %d icons saved
    No such app.    %1.15g  %lg %1.17g  ï»¿ Wrong PIN   pin No path Outside the SD card text/html   Cannot open the file    application/octet-stream    Upload failed   lx_web  I (%lu) %s: received %s
@@ -13165,4 +13165,4 @@ expression: %s
    Øÿÿÿ      memspi_host_program_page    memspi_host_erase_block memspi_host_erase_sector    memspi  âóO¢óOÔbóOøaóOcóOöcóO²aóO(bóO\dóOâ!óOdbóO2!óOæ!óO¢bóOê!óO°óOÔóO        ,,óO@,óO    X±óO$óO¦eóO^fóO<eóO¾fóO$tóO>sóO      ®lóOFgóO                ^róOkóO
 uóO   úlóOgóOŞeóO†eóO    ”góOÀkóObeóOlóO(eóOFhóOgd  spi_flash_chip_generic_get_write_protect    ²óO$óOZfóO^fóO(fóO¾fóO–oóOÊnóO      ®lóOFgóO                .jóOkóObpóO   úlóOgóOüqóO,qóO    ”góOÀkóO
 jóOlóO„ióOFhóOgeneric chip_generic    ˜²óO$óOróO^fóO(fóO¾fóO$tóO>sóO      ®lóOFgóO                ^róOkóO
-uóO   úlóOgóOüqóO,qóO    ”góOÀkóO:róOlóO&róOFhóOwinbond chip_wb  €PØ   7PQ¡eAMÁ7ÅPÅ· €ıAmÁ7ÅPÅ…EAMÁ7ÅP8EÁ7ÅPÅ7…eÁ7UPEEÁ7 €A7 €A€ó" À3ƒÂó# ÀãÎcş7UPEEÁ7eP·@ AMÁ7eP· AMÁ7eP·ÀÿıAmÁ7eP· ÿıAmÁ·ÀO‚‡€P                                                   „ÂÉäàè%‡'aÎÎ··Ñ5öôıÆòö:»¸}}CÅ
+uóO   úlóOgóOüqóO,qóO    ”góOÀkóO:róOlóO&róOFhóOwinbond chip_wb  €PØ   7PQ¡eAMÁ7ÅPÅ· €ıAmÁ7ÅPÅ…EAMÁ7ÅP8EÁ7ÅPÅ7…eÁ7UPEEÁ7 €A7 €A€ó" À3ƒÂó# ÀãÎcş7UPEEÁ7eP·@ AMÁ7eP· AMÁ7eP·ÀÿıAmÁ7eP· ÿıAmÁ·ÀO‚‡€P                                                   PdeØ«˜W4Ğ[\•Ñr*{³›¸Ğ5×ïõ÷…ÜÌ
