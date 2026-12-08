@@ -1,10 +1,10 @@
 {
-  "version": "0.33.2",
+  "version": "0.33.3",
   "boards": {
     "guition_p4_43_v3": {
       "url": "https://raw.githubusercontent.com/irinauchitel-eng/p4-launcher/main/release/launcher_guition_p4_43_v3.bin",
       "size": 3018720,
-      "sha256": "a47e285ac5b739cf8fc455ac55f11c02f8e5cc859b748fbff36ed13c4c0df589",
+      "sha256": "3d949d9fe384c8570d9e6377605719cf16dc93e0f8fa0a0057e77886fa26c014",
       "c6": {
         "url": "https://github.com/abedchina/esp32-p4-launcher-v3-fix/releases/download/v0.29.2/c6_2.12.13.bin",
         "size": 1237152,
