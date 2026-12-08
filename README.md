@@ -8,18 +8,18 @@
 - עדכוני הלאנצ'ר (Settings → Update) מגיעים מה-repo הזה:
   `https://raw.githubusercontent.com/irinauchitel-eng/p4-launcher/main/latest.json`
 - רשימת האפליקציות של ה-Store נלקחת מהקובץ `apps.json` שב-repo הזה (האפליקציות עצמן עדיין מאוחסנות אצל abedchina).
-- מספר גרסה: 0.33.4 (קוד זהה ל-0.33.0, רק השינויים שלמעלה).
-- רקע פרחים: מובנה בקושחה (נכתב לכרטיס כ-`launcher/bg_irina_1.png`).
+- מספר גרסה: 0.33.5 (קוד זהה ל-0.33.0, רק השינויים שלמעלה).
+- רקע פרחים: מובנה בקושחה (נכתב לכרטיס כ-`launcher/bg_irina_2.png`).
 
 ## התקנה
 **דרך א' – בלי צריבה (הלוח כבר מריץ Launcher 0.33):**
 1. מעתיקים את תוכן התיקייה `SDcard` לשורש כרטיס ה-SD (הקבצים `launcher/background.png`, `update/ota_url.txt`, `update/apps_url.txt`).
-2. מחזירים את הכרטיס ללוח, מתחברים ל-Wi-Fi ובוחרים Settings → Update. הלאנצ'ר יוריד את 0.33.4 מה-repo הזה.
+2. מחזירים את הכרטיס ללוח, מתחברים ל-Wi-Fi ובוחרים Settings → Update. הלאנצ'ר יוריד את 0.33.5 מה-repo הזה.
 
 **דרך ב' – צריבה מלאה:**
-צורבים את `firmware/launcher_guition_p4_43_v3_0.33.4_full.bin` בכתובת `0x0` עם esptool-js (Chrome/Edge) או:
+צורבים את `firmware/launcher_guition_p4_43_v3_0.33.5_full.bin` בכתובת `0x0` עם esptool-js (Chrome/Edge) או:
 ```
-esptool --chip esp32p4 write-flash 0x0 launcher_guition_p4_43_v3_0.33.4_full.bin
+esptool --chip esp32p4 write-flash 0x0 launcher_guition_p4_43_v3_0.33.5_full.bin
 ```
 
 ## קבצי השרת (ב-repo הזה)
